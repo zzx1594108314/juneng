@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">聚能云管家</string>
+    <string name="scan_text">将二维码放入框内, 即可自动扫描</string>
+    <string name="select_seller_tip_text">请点击选择经销商</string>
+    <string name="pull_to_refresh_pull_label">下拉刷新</string>
+    <string name="pull_to_refresh_release_label">释放立即刷新</string>
+    <string name="pushmsg_center_load_more_ongoing_text">正在加载中</string>
+
+    <string name="cancel">取消</string>
+    <string name="title">请选择时间</string>
+    <string name="confirm">确定</string>
+    <string name="year">年</string>
+    <string name="month">月</string>
+    <string name="day">日</string>
+    <string name="hour">时</string>
+    <string name="minute">分</string>
+
+    <string name="select_date">选择日期</string>
+    <string name="current_date">当前日期</string>
+    <string name="select_time">选择时间</string>
+    <string name="current_time">当前时间</string>
+
+    <string name="linkguolu">链接锅炉</string>
+    <string name="unbindingguolu">解绑锅炉</string>
+</resources>

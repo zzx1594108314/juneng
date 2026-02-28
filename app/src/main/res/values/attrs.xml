@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="MarqueeTextView">
+        <attr name="mtv_text" format="string" />
+        <attr name="mtv_textColor" format="color" />
+        <attr name="mtv_textSize" format="dimension" />
+        <attr name="mtv_speed" format="float" />
+        <attr name="mtv_direction">
+            <flag name="horizontal" value="0" />
+            <flag name="vertical" value="1" />
+        </attr>
+        <attr name="mtv_repeatDelay" format="integer" />
+        <attr name="mtv_repeatMode">
+            <enum name="restart" value="1" />
+            <enum name="reverse" value="2" />
+        </attr>
+        <attr name="mtvInterpolator" format="reference" />
+        <attr name="mtv_loop" format="boolean" />
+    </declare-styleable>
+
+</resources>

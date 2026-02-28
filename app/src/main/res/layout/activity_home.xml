@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:background="#040404">
+
+        <ImageView
+            android:id="@+id/img_person"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="20dp"
+            android:paddingRight="20dp"
+            android:src="@mipmap/ic_person_more" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:gravity="center"
+            android:text="锅炉列表"
+            android:textStyle="bold"
+            android:textColor="#ffffff"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/img_add"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:paddingLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:src="@mipmap/plus" />
+    </RelativeLayout>
+
+    <com.lihao.junengproject.Custom.PullToRefreshView
+        android:id="@+id/system_main_pull_refresh_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:visibility="visible"
+        android:orientation="vertical">
+
+        <ListView
+            android:id="@+id/lv_guolu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#03010F"
+            android:layout_weight="1" />
+    </com.lihao.junengproject.Custom.PullToRefreshView>
+
+    <TextView
+        android:id="@+id/tv_nonews"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:gravity="center"
+        android:background="#03010F"
+        android:textColor="#ffffff"
+        android:text="暂无绑定控制器"
+        android:textSize="@dimen/x50" />
+
+</LinearLayout>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@mipmap/ic_background"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="#040404">
+
+        <ImageView
+            android:id="@+id/img_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="20dp"
+            android:src="@mipmap/back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:text="修改密码"
+            android:textStyle="bold"
+            android:textColor="#ffffff"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="54dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="12dp"
+            android:background="@drawable/sure_bg"
+            android:gravity="center"
+            android:text="确定"
+            android:visibility="gone"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="25dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_alignLeft="@+id/edt_oldpwd"
+            android:layout_marginLeft="14.5dp"
+            android:src="@mipmap/lock" />
+
+        <EditText
+            android:id="@+id/edt_oldpwd"
+            android:layout_width="227dp"
+            android:layout_height="36dp"
+            android:layout_centerInParent="true"
+            android:background="@mipmap/ic_input_bg"
+            android:hint="输入旧密码"
+            android:paddingLeft="37dp"
+            android:textColorHint="@color/white"
+            android:textColor="@color/white"
+            android:inputType="textPassword"
+            android:textSize="13sp" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_alignLeft="@+id/edt_newpwd"
+            android:layout_marginLeft="14.5dp"
+            android:src="@mipmap/lock" />
+
+        <EditText
+            android:id="@+id/edt_newpwd"
+            android:layout_width="227dp"
+            android:layout_height="36dp"
+            android:layout_centerInParent="true"
+            android:background="@mipmap/ic_input_bg"
+            android:hint="输入新密码"
+            android:paddingLeft="37dp"
+            android:textColorHint="@color/white"
+            android:textColor="@color/white"
+            android:inputType="textPassword"
+            android:textSize="13sp" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_alignLeft="@+id/edt_confirmpwd"
+            android:layout_marginLeft="14.5dp"
+            android:src="@mipmap/lock" />
+
+        <EditText
+            android:id="@+id/edt_confirmpwd"
+            android:layout_width="227dp"
+            android:layout_height="36dp"
+            android:layout_centerInParent="true"
+            android:background="@mipmap/ic_input_bg"
+            android:hint="确认新密码"
+            android:paddingLeft="37dp"
+            android:textColorHint="@color/white"
+            android:textColor="@color/white"
+            android:inputType="textPassword"
+            android:textSize="13sp" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/btn_confirm"
+        android:layout_width="241dp"
+        android:layout_height="64.5dp"
+        android:layout_marginTop="100dp"
+        android:background="@mipmap/ic_confirm"
+        android:layout_gravity="center_horizontal">
+    </TextView>
+
+
+</LinearLayout>

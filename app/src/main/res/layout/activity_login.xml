@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@mipmap/ic_background"
+    android:orientation="vertical">
+
+    <ImageView
+        android:layout_width="160dp"
+        android:layout_height="87dp"
+        android:src="@mipmap/ic_login_logo"
+        android:layout_marginTop="47dp"
+        android:layout_gravity="center_horizontal">
+    </ImageView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:gravity="center_horizontal"
+        android:text="聚 能 云 管 家"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:layout_marginTop="17dp">
+    </TextView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center_horizontal"
+        android:text="JUNENGYUNGUANJIA"
+        android:textSize="12sp"
+        android:textColor="#FFFFFF">
+    </TextView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:gravity="center_horizontal"
+        android:text="登 录 账 号"
+        android:textSize="14sp"
+        android:layout_marginTop="12dp">
+    </TextView>
+
+    <ImageView
+        android:layout_width="54dp"
+        android:layout_height="7dp"
+        android:layout_marginTop="5dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@mipmap/ic_login_view">
+    </ImageView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:layout_centerVertical="true"
+                android:layout_alignLeft="@+id/edt_telephonenum"
+                android:layout_marginLeft="14.5dp"
+                android:src="@mipmap/tellphone" />
+
+            <EditText
+                android:id="@+id/edt_telephonenum"
+                android:layout_width="227dp"
+                android:layout_height="36dp"
+                android:layout_centerHorizontal="true"
+                android:background="@mipmap/ic_input_bg"
+                android:hint="手机号"
+                android:textColorHint="#eeeeee"
+                android:textColor="#ffffff"
+                android:paddingLeft="37dp"
+                android:inputType="number"
+                android:maxLength="11"
+                android:textSize="12sp" />
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp">
+
+            <ImageView
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:layout_centerVertical="true"
+                android:layout_alignLeft="@+id/edt_pwd"
+                android:layout_marginLeft="14.5dp"
+                android:src="@mipmap/lock" />
+
+            <EditText
+                android:id="@+id/edt_pwd"
+                android:layout_width="227dp"
+                android:layout_height="36dp"
+                android:layout_centerHorizontal="true"
+                android:background="@mipmap/ic_input_bg"
+                android:hint="密码"
+                android:paddingLeft="37dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#eeeeee"
+                android:inputType="textPassword"
+                android:textSize="12sp" />
+
+
+            <CheckBox
+                android:id="@+id/cb"
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:layout_centerVertical="true"
+                android:layout_alignRight="@+id/edt_pwd"
+                android:layout_marginRight="15dp"
+                android:background="@drawable/showpwd"
+                android:button="@null" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp">
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_weight="1">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_centerVertical="true"
+                android:layout_toLeftOf="@+id/txt_register"
+                android:layout_marginRight="3.5dp"
+                android:src="@mipmap/ic_tip_login">
+            </ImageView>
+
+            <TextView
+                android:id="@+id/txt_register"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="新用户注册"
+                android:layout_marginRight="25dp"
+                android:layout_alignParentRight="true"
+                android:textColor="#ffffff"
+                android:textSize="13sp" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_weight="1">
+
+            <ImageView
+                android:id="@+id/tip_image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="25dp"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/ic_tip_login">
+            </ImageView>
+
+            <TextView
+                android:id="@+id/txt_forgetpwd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@+id/tip_image"
+                android:layout_marginLeft="3.5dp"
+                android:text="忘记密码?"
+                android:textColor="#ffffff"
+                android:textSize="13sp" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/btn_login"
+        android:layout_width="241dp"
+        android:layout_height="64.5dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="91dp"
+        android:background="@mipmap/conner_red_big"
+        android:gravity="center" />
+
+
+
+</LinearLayout>
